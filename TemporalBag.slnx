@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TemporalBag.Core/TemporalBag.Core.csproj" />
+  <Project Path="TemporalBag.Tests/TemporalBag.Tests.csproj" />
+</Solution>
